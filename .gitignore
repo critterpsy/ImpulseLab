@@ -1,0 +1,27 @@
+# Build outputs
+/build/
+/out/
+/bin/
+/lib/
+
+# CMake
+/CMakeFiles/
+/CMakeCache.txt
+/cmake_install.cmake
+/compile_commands.json
+/Testing/
+/CTestTestfile.cmake
+/Makefile
+
+# IDEs and editors
+/.idea/
+/.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Coverage and profiling
+*.gcda
+*.gcno
+*.profraw
+*.profdata
